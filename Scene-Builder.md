@@ -47,7 +47,7 @@ The controls are the deferent elements that interact with the user like buttons,
 
 #### Menus
 
-[[Pasted image 20231201185701.png]]
+[[Ressources/Pasted image 20231201185701.png]]
 
 This is literals, its for adding menus.
 
