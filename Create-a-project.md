@@ -2,7 +2,8 @@
 
 ## Create a project from IDEA
 
-![[Pasted image 20231201182306.png]]
+[[Ressources/Pasted image 20231201182306.png]]
+
 1. Select **JavaFX** `Generator`
 2. Setup the name, location
 3. According to : https://openjfx.io/openjfx-docs/#maven
