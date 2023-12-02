@@ -16,7 +16,7 @@ Once installed, you can start load an [[FXML]] file.
 # The UI
 
 The following headers will be based on this.
-![[Pasted image 20231201183539.png]]
+![[Ressources/Pasted image 20231201183539.png]]
 
 ## Left panel
 
